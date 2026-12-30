@@ -1,0 +1,12 @@
+{
+  "appId": "com.poswal.focus2027",
+  "appName": "Focus 2027",
+  "webDir": "dist",
+  "android": {
+    "backgroundColor": "#0a0a0b",
+    "allowMixedContent": false
+  },
+  "server": {
+    "androidScheme": "https"
+  }
+}

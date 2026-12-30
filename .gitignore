@@ -15,3 +15,14 @@ desktop.ini
 # Environment
 .env
 .env.*
+
+# Android / Capacitor build artifacts
+*.apk
+*.aab
+app/android/.gradle/
+app/android/build/
+app/android/app/build/
+app/android/local.properties
+app/android/app/src/main/assets/public/
+app/android/capacitor-cordova-android-plugins/
+
